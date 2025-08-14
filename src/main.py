@@ -1,5 +1,6 @@
+#!/usr/bin/env python3
 """
-Enhanced main entry point for the Jarvis Eyes and Ears application.
+Enhanced main entry point for the Jarvis Eyes and Ears (Argus) application.
 """
 
 import logging
@@ -14,7 +15,7 @@ from src.config_manager import ConfigManager
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Jarvis Eyes and Ears")
+    parser = argparse.ArgumentParser(description="Jarvis Eyes and Ears (Argus)")
     parser.add_argument("--dev", action="store_true", help="Run in development mode")
     args = parser.parse_args()
 
@@ -23,7 +24,7 @@ def main():
     
     # Initialize logging
     log_level = config.get("LOGGING", "level", "INFO")
-    log_file = config.get("LOGGING", "file", "logs/jarvis-eyes-and-ears.log")
+    log_file = config.get("LOGGING", "file", "logs/argus.log")
     
     logging.basicConfig(
         level=getattr(logging, log_level),
@@ -36,7 +37,7 @@ def main():
     
     logger = logging.getLogger(__name__)
 
-    logger.info("Starting Jarvis Eyes and Ears")
+    logger.info("Starting Argus - Jarvis Eyes and Ears")
 
     # Initialize components
     audio_capture = AudioCapture()
@@ -103,7 +104,7 @@ def main():
             time.sleep(0.1)
 
     except KeyboardInterrupt:
-        logger.info("Shutting down...")
+        logger.info("Shutting down Argus...")
     except Exception as e:
         logger.error(f"Unexpected error: {e}")
     finally:

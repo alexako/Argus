@@ -1,5 +1,5 @@
 """
-Enhanced Audio player module for Jarvis Eyes and Ears.
+Enhanced Audio player module for Jarvis Eyes and Ears (Argus).
 """
 
 import pyaudio
@@ -8,6 +8,7 @@ import time
 import logging
 import io
 from src.config_manager import ConfigManager
+from src.tts_manager import TTSManager
 
 
 class AudioPlayer:
@@ -19,6 +20,7 @@ class AudioPlayer:
         self.channels = 1
         self.audio = pyaudio.PyAudio()
         self.stream = None
+        self.tts_manager = TTSManager()
         self.logger = logging.getLogger(__name__)
 
     def play_response(self, audio_data: bytes):
@@ -48,13 +50,6 @@ class AudioPlayer:
         except Exception as e:
             self.logger.error(f"Error playing audio response: {e}")
 
-    def play_preprogrammed_response(self, text: str):
-        """Play pre-programmed text response using text-to-speech."""
-        # This would integrate with a TTS library like gTTS or pyttsx3
-        # For now, we'll just print the text
-        print(f"Pre-programmed response: {text}")
-        self.logger.info(f"Pre-programmed response played: {text}")
-
     def play_text_response(self, text: str):
         """
         Play text response using text-to-speech.
@@ -63,9 +58,7 @@ class AudioPlayer:
             text (str): The text to convert to speech and play
         """
         try:
-            # This would integrate with a TTS library
-            # For now, we'll just print the text and simulate audio playback
-            print(f"Playing TTS: {text}")
+            self.tts_manager.speak(text, blocking=True)
             self.logger.info(f"TTS response played: {text}")
         except Exception as e:
             self.logger.error(f"Error playing TTS response: {e}")
@@ -77,8 +70,11 @@ class AudioPlayer:
         Args:
             volume (float): Volume level between 0.0 and 1.0
         """
-        # Implementation would depend on the audio system
-        # This is a placeholder
+        # Set TTS volume
+        self.tts_manager.set_volume(volume)
+        
+        # Note: Setting system audio volume would require additional libraries
+        # and is platform-specific
         if 0.0 <= volume <= 1.0:
             self.logger.info(f"Volume set to {volume}")
         else:
