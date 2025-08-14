@@ -1,0 +1,21 @@
+{
+  "name": "jarvis-eyes-and-ears",
+  "version": "0.1.0",
+  "description": "The 'eyes and ears' component for the Jarvis AI personal assistant, running on Raspberry Pi with microphone and camera.",
+  "main": "src/main.py",
+  "scripts": {
+    "start": "python src/main.py",
+    "test": "python -m pytest tests/",
+    "dev": "python src/main.py --dev"
+  },
+  "keywords": [
+    "jarvis",
+    "ai",
+    "raspberry-pi",
+    "assistant",
+    "audio",
+    "camera"
+  ],
+  "author": "Alex",
+  "license": "MIT"
+}
