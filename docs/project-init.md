@@ -17,3 +17,4 @@ This project has been initialized with Git and GitFlow branching strategy.
 5. Create API client for communication with Jarvis server
 6. Implement pre-programmed responses
 7. Add audio playback capabilities
+8. Implement TTS functionality

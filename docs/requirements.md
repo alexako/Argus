@@ -1,4 +1,4 @@
-# Core Requirements
+# Core Requirements for Argus
 
 ## Functional Requirements
 1. **Audio Capture**

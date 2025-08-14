@@ -1,5 +1,5 @@
 """
-Configuration manager for Jarvis Eyes and Ears.
+Configuration manager for Jarvis Argus.
 """
 
 import configparser

@@ -1,5 +1,5 @@
 """
-Enhanced Audio capture module for Jarvis Eyes and Ears.
+Enhanced Audio capture module for Jarvis Argus.
 """
 
 import pyaudio

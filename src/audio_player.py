@@ -1,5 +1,5 @@
 """
-Enhanced Audio player module for Jarvis Eyes and Ears (Argus).
+Enhanced Audio player module for Jarvis Argus (Argus).
 """
 
 import pyaudio

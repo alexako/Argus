@@ -1,5 +1,5 @@
 """
-Enhanced API client module for Jarvis Eyes and Ears.
+Enhanced API client module for Jarvis Argus.
 """
 
 import requests

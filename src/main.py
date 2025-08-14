@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Enhanced main entry point for the Jarvis Eyes and Ears (Argus) application.
+Main entry point for Argus - the eyes and ears of Jarvis.
 """
 
 import logging
@@ -15,7 +15,7 @@ from src.config_manager import ConfigManager
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Jarvis Eyes and Ears (Argus)")
+    parser = argparse.ArgumentParser(description="Argus - Jarvis Eyes and Ears")
     parser.add_argument("--dev", action="store_true", help="Run in development mode")
     args = parser.parse_args()
 

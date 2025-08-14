@@ -1,5 +1,5 @@
 """
-Text-to-Speech module for Jarvis Eyes and Ears (Argus).
+Text-to-Speech module for Jarvis Argus (Argus).
 This module provides lightweight TTS functionality suitable for Raspberry Pi.
 """
 

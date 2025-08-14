@@ -1,5 +1,5 @@
 """
-Pre-programmed responses for Jarvis Eyes and Ears.
+Pre-programmed responses for Jarvis Argus.
 """
 
 import re

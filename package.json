@@ -1,7 +1,7 @@
 {
-  "name": "jarvis-eyes-and-ears",
+  "name": "argus",
   "version": "0.1.0",
-  "description": "The 'eyes and ears' component for the Jarvis AI personal assistant, running on Raspberry Pi with microphone and camera.",
+  "description": "Argus - The 'eyes and ears' component for the Jarvis AI personal assistant, running on Raspberry Pi with microphone and camera.",
   "main": "src/main.py",
   "scripts": {
     "start": "python src/main.py",
@@ -14,7 +14,8 @@
     "raspberry-pi",
     "assistant",
     "audio",
-    "camera"
+    "camera",
+    "argus"
   ],
   "author": "Alex",
   "license": "MIT"

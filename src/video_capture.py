@@ -1,5 +1,5 @@
 """
-Enhanced Video capture module for Jarvis Eyes and Ears.
+Enhanced Video capture module for Jarvis Argus.
 """
 
 import cv2

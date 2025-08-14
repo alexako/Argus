@@ -23,7 +23,7 @@ Instructions for setting up and running the project will be added here as the pr
 
 ## Project Structure
 ```
-jarvis-eyes-and-ears/
+argus/
 ├── src/                 # Source code
 ├── tests/               # Unit tests
 ├── docs/                # Documentation
